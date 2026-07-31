@@ -1,0 +1,18 @@
+{
+  "drift_point": 800,
+  "label_delay": 150,
+  "proxy_group_accuracy": 0.7233333333333334,
+  "fairsentry_dpg_alarm": null,
+  "fairsentry_eog_alarm": 1699,
+  "oracle_dpg_alarm": 2149,
+  "oracle_eog_alarm": 949,
+  "periodic_audit_alarm": null,
+  "drift_type": "Prevalence / label-rate drift (real-world outcome rate changed for one group)",
+  "top_slice": {
+    "region": 3.0,
+    "occupation": 3.0,
+    "pre_gap": 0.033333333333333326,
+    "post_gap": 0.5,
+    "delta": 0.4666666666666667
+  }
+}
